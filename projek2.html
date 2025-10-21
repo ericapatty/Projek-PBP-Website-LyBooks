@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LyBooks</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="projek2.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navigation-wrap">
+            <div class="container">
+                <a class="navbar-brand" href="#"><b>Ly<i>Books</i></b></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <i class="fas fa-stream navbar-toggler-icon"></i>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#home">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#about">About Us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#explore">Explore Books</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#review">Reviews</a>
+                        </li>
+                    </ul>
+                    <button type="button" class="btn">
+                    <i class = "fa fa-shopping-cart"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home">
+        <div class="container-fluid px-0 top-banner">
+            <div class="row">
+                <div class="col-lg-5 col-md-6">
+                    <h1>BEST DEAL ON YOUR FAVORITE BOOKS</h1>
+                    <p>Discover a world of stories waiting to be read. Each book is<br>handpicked to fill your quiet moments with warmth, inspiration,<br>end endless imagination. Grab your favorite reads before they're<br>gone - great stories await you!</p>
+                    <div class="home-btn">
+                        <a href="#explore">Explore Now</a>
+                    </div>
+                </div>
+                <div class="col-lg-7 col-md-6 text-center">
+                    <img src="coverbooks.png" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+            <div class="row">
+                <div class="image">
+                    <img src="aboutbooks13.png" alt="">
+                </div>
+                <div class="content">
+                    <h3>" Why Choose Us? "</h3>
+                    <p>At LyBooks, we believe every story deserves to be discovered. Our bookstore offers a curated selection of inspiring, heartwarming, and exciting reads for every mood. With affordable prices and friendly service, LyBooks is here to make finding your next favorite book simple and enjoyable.</p>
+                    <div class="icons-container">
+                        <div class="icons">
+                            <i class="bi bi-patch-check-fill"></i>
+                            <span>Quality Books</span>
+                            <p>We curate a selection of high-quality books across various genres to ensure you have access to the best reads.</p>
+                        </div>
+                        <div class="icons">
+                            <i class="bi bi-tags-fill"></i>
+                            <span>Affordable Prices</span>
+                            <p>We believe that great books should be accessible to everyone, which is why we offer competitive prices and regular discounts.</p>
+                        </div>
+                        <div class="icons">
+                            <i class="bi bi-person-hearts"></i>
+                            <span>Excellent Customer Support</span>
+                            <p>Our dedicated support team is here to assist you with any inquiries or issues, ensuring a smooth and enjoyable shopping experience.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <hr>
+    <section class="collection" id="explore">
+        <div class="container">
+            <div class="title text-center">
+                <h2 class = "position-relative d-inline-block">New Collection</h2>
+            </div>
+            <div class="row g-0">
+                <div class ="d-flex flex-wrap justify-content-center mt-5 filter-button-group">
+                    <button type="button" class="btn m-2 text-dark active-filter-btn" data-filter = "*">All</button>
+                    <button type="button" class="btn m-2 text-dark" data-filter = ".best">Best Seller</button>
+                    <button type="button" class="btn m-2 text-dark" data-filter = ".feat">Featured</button>
+                    <button type="button" class="btn m-2 text-dark" data-filter = ".new">New Arrival</button>
+                </div>
+            </div>
+            <div class = "collection-list mt-4 row gx-0 gy-3">
+                <div class="col-md-6 col-lg-4 col-xl-3 p-2 best">
+                    <div class="collection-img">
+                        <img src="book1.jpg" class="w-100">
+                    </div>
+                    <div class="">
+                        <div class="rating mt-3">
+                            <span class=""><i class="fas fa-star"></i></span>
+                            <span class=""><i class="fas fa-star"></i></span>
+                            <span class=""><i class="fas fa-star"></i></span>
+                            <span class=""><i class="fas fa-star"></i></span>
+                            <span class=""><i class="fas fa-star"></i></span>
+                        </div>
+                        <p class="">Harry Potter: Deathly Hallows</p>
+                        <span class="fw-bold">$ 25.99</span>
+                    </div>
+                    <a href="#" class="btn btn-primary mt-3">Add to Cart</a>
+                </div>
+                <div class="col-md-6 col-lg-4 col-xl-3 p-2 feat">
+                    <div class="collection-img">
+                        <img src="book2.jpg" class="w-100">
+                    </div>
+                    <div class="">
+                        <div class="rating mt-3">
+                            <span class=""><i class="fas fa-star"></i></span>
+                            <span class=""><i class="fas fa-star"></i></span>
+                            <span class=""><i class="fas fa-star"></i></span>
+                            <span class=""><i class="fas fa-star"></i></span>
+                            <span class=""><i class="fas fa-star"></i></span>
+                        </div>
+                        <p class="">The Maze Runner: The Death Cure</p>
+                        <span class="fw-bold">$ 18.75</span>
+                    </div>
+                    <a href="#" class="btn btn-primary mt-3">Add to Cart</a>
+                </div>
+                <div class="col-md-6 col-lg-4 col-xl-3 p-2 feat">
+                    <div class="collection-img">
+                        <img src="book3.png" class="w-100">
+                    </div>
+                    <div class="">
+                        <div class="rating mt-3">
+                            <span class=""><i class="fas fa-star"></i></span>
+                            <span class=""><i class="fas fa-star"></i></span>
+                            <span class=""><i class="fas fa-star"></i></span>
+                            <span class=""><i class="fas fa-star"></i></span>
+                            <span class=""><i class="fas fa-star"></i></span>
+                        </div>
+                        <p class="">The Hobbit</p>
+                        <span class="fw-bold">$ 19.50</span>
+                    </div>
+                    <a href="#" class="btn btn-primary mt-3">Add to Cart</a>
+                </div>
+                <div class="col-md-6 col-lg-4 col-xl-3 p-2 feat">
+                    <div class="collection-img">
+                        <img src="book4.jpg" class="w-100">
+                    </div>
+                    <div class="">
+                        <div class="rating mt-3">
+                            <span class=""><i class="fas fa-star"></i></span>
+                            <span class=""><i class="fas fa-star"></i></span>
+                            <span class=""><i class="fas fa-star"></i></span>
+                            <span class=""><i class="fas fa-star"></i></span>
+                            <span class=""><i class="fas fa-star"></i></span>
+                        </div>
+                        <p class="">Good Omens</p>
+                        <span class="fw-bold">$ 21.40</span>
+                    </div>
+                    <a href="#" class="btn btn-primary mt-3">Add to Cart</a>
+                </div>
+                <div class="col-md-6 col-lg-4 col-xl-3 p-2 best">
+                    <div class="collection-img">
+                        <img src="book5.jpg" class="w-100">
+                    </div>
+                    <div class="">
+                        <div class="rating mt-3">
+                            <span class=""><i class="fas fa-star"></i></span>
+                            <span class=""><i class="fas fa-star"></i></span>
+                            <span class=""><i class="fas fa-star"></i></span>
+                            <span class=""><i class="fas fa-star"></i></span>
+                            <span class=""><i class="fas fa-star"></i></span>
+                        </div>
+                        <p class="">The Lord of the Rings: The Return of the King</p>
+                        <span class="fw-bold">$ 27.90</span>
+                    </div>
+                    <a href="#" class="btn btn-primary mt-3">Add to Cart</a>
+                </div>
+                <div class="col-md-6 col-lg-4 col-xl-3 p-2 new">
+                    <div class="collection-img">
+                        <img src="book6.jpg" class="w-100">
+                    </div>
+                    <div class="">
+                        <div class="rating mt-3">
+                            <span class=""><i class="fas fa-star"></i></span>
+                            <span class=""><i class="fas fa-star"></i></span>
+                            <span class=""><i class="fas fa-star"></i></span>
+                            <span class=""><i class="fas fa-star"></i></span>
+                            <span class=""><i class="fas fa-star"></i></span>
+                        </div>
+                        <p class="">Diary of a Wimpy Kid: The Ugly Truth</p>
+                        <span class="fw-bold">$ 14.99</span>
+                    </div>
+                    <a href="#" class="btn btn-primary mt-3">Add to Cart</a>
+                </div>
+                <div class="col-md-6 col-lg-4 col-xl-3 p-2 feat">
+                    <div class="collection-img">
+                        <img src="book7.jpg" class="w-100">
+                    </div>
+                    <div class="">
+                        <div class="rating mt-3">
+                            <span class=""><i class="fas fa-star"></i></span>
+                            <span class=""><i class="fas fa-star"></i></span>
+                            <span class=""><i class="fas fa-star"></i></span>
+                            <span class=""><i class="fas fa-star"></i></span>
+                            <span class=""><i class="fas fa-star"></i></span>
+                        </div>
+                        <p class="">Me Before You</p>
+                        <span class="fw-bold">$ 16.99</span>
+                    </div>
+                    <a href="#" class="btn btn-primary mt-3">Add to Cart</a>
+                </div>
+                <div class="col-md-6 col-lg-4 col-xl-3 p-2 new">
+                    <div class="collection-img">
+                        <img src="book8.jpg" class="w-100">
+                    </div>
+                    <div class="">
+                        <div class="rating mt-3">
+                            <span class=""><i class="fas fa-star"></i></span>
+                            <span class=""><i class="fas fa-star"></i></span>
+                            <span class=""><i class="fas fa-star"></i></span>
+                            <span class=""><i class="fas fa-star"></i></span>
+                            <span class=""><i class="fas fa-star"></i></span>
+                        </div>
+                        <p class="">To All the Boys I’ve Loved Before</p>
+                        <span class="fw-bold">$ 15.50</span>
+                    </div>
+                    <a href="#" class="btn btn-primary mt-3">Add to Cart</a>
+                </div>
+                <div class="col-md-6 col-lg-4 col-xl-3 p-2 best">
+                    <div class="collection-img">
+                        <img src="book9.jpg" class="w-100">
+                    </div>
+                    <div class="">
+                        <div class="rating mt-3">
+                            <span class=""><i class="fas fa-star"></i></span>
+                            <span class=""><i class="fas fa-star"></i></span>
+                            <span class=""><i class="fas fa-star"></i></span>
+                            <span class=""><i class="fas fa-star"></i></span>
+                            <span class=""><i class="fas fa-star"></i></span>
+                        </div>
+                        <p class="">The Hitchhiker’s Guide to the Galaxy</p>
+                        <span class="fw-bold">$ 17.99</span>
+                    </div>
+                    <a href="#" class="btn btn-primary mt-3">Add to Cart</a>
+                </div>
+                <div class="col-md-6 col-lg-4 col-xl-3 p-2 best">
+                    <div class="collection-img">
+                        <img src="book10.jpg" class="w-100">
+                    </div>
+                    <div class="">
+                        <div class="rating mt-3">
+                            <span class=""><i class="fas fa-star"></i></span>
+                            <span class=""><i class="fas fa-star"></i></span>
+                            <span class=""><i class="fas fa-star"></i></span>
+                            <span class=""><i class="fas fa-star"></i></span>
+                            <span class=""><i class="fas fa-star"></i></span>
+                        </div>
+                        <p class="">The Fault in Our Stars</p>
+                        <span class="fw-bold">$ 17.20</span>
+                    </div>
+                    <a href="#" class="btn btn-primary mt-3">Add to Cart</a>
+                </div>
+                <div class="col-md-6 col-lg-4 col-xl-3 p-2 best">
+                    <div class="collection-img">
+                        <img src="book11.jpg" class="w-100">
+                    </div>
+                    <div class="">
+                        <div class="rating mt-3">
+                            <span class=""><i class="fas fa-star"></i></span>
+                            <span class=""><i class="fas fa-star"></i></span>
+                            <span class=""><i class="fas fa-star"></i></span>
+                            <span class=""><i class="fas fa-star"></i></span>
+                            <span class=""><i class="fas fa-star"></i></span>
+                        </div>
+                        <p class="">Gone Girl</p>
+                        <span class="fw-bold">$ 22.80</span>
+                    </div>
+                    <a href="#" class="btn btn-primary mt-3">Add to Cart</a>
+                </div>
+                <div class="col-md-6 col-lg-4 col-xl-3 p-2 new">
+                    <div class="collection-img">
+                        <img src="book12.jpg" class="w-100">
+                    </div>
+                    <div class="">
+                        <div class="rating mt-3">
+                            <span class=""><i class="fas fa-star"></i></span>
+                            <span class=""><i class="fas fa-star"></i></span>
+                            <span class=""><i class="fas fa-star"></i></span>
+                            <span class=""><i class="fas fa-star"></i></span>
+                            <span class=""><i class="fas fa-star"></i></span>
+                        </div>
+                        <p class="">The Da Vinci Code</p>
+                        <span class="fw-bold">$ 23.50</span>
+                    </div>
+                    <a href="#" class="btn btn-primary mt-3">Add to Cart</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h4>Your Cart</h4>
+            <button id="close-cart" class="close-cart-btn">&times;</button>
+        </div>
+        <ul id="cart-items"></ul>
+        <div class="cart-total">
+            <h5>Total: <span id="cart-total">$0.00</span></h5>
+        </div>
+        <div class="cart-footer">
+            <button id="checkout-btn" class="btn btn-success">Checkout</button>
+        </div>
+    </div>
+
+    <hr> 
+
+    <section id="review" class="review py-5">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5">Customer Reviews</h2>
+            <div id="reviewCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="card mx-auto p-4 shadow border-0" style="max-width: 550px;">
+                            <div class="d-flex align-items-center mb-3 text-start">
+                                <img src="user1.jpg" class="rounded-circle mb-3" width="100" height="100" alt="User 1">
+                                <div class="profile-info">
+                                    <h5 class="fw-bold mb-1">Samantha Lee</h5>
+                                    <div class="text-warning">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-half"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="text-muted fst-italic">"I love shopping at LyBooks! Their service is fast, the packaging is neat, and the books always arrive in perfect condition. It really feels like they care about every order."</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="card mx-auto p-4 shadow border-0" style="max-width: 550px;">
+                            <div class="d-flex align-items-center mb-3 text-start">
+                                <img src="user2.jpg" class="rounded-circle mb-3" width="100" height="100" alt="User 1">
+                                <div class="profile-info">
+                                    <h5 class="fw-bold mb-1">Michael Tan</h5>
+                                    <div class="text-warning">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="text-muted fst-italic">"Affordable prices, great selection, and super friendly support. The delivery was quick too! LyBooks definitely makes online book shopping stress-free."</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="card mx-auto p-4 shadow border-0" style="max-width: 550px;">
+                            <div class="d-flex align-items-center mb-3 text-start">
+                                <img src="user3.jpg" class="rounded-circle mb-3" width="100" height="100" alt="User 1">
+                                <div class="profile-info">
+                                    <h5 class="fw-bold mb-1">Alicia Gomez</h5>
+                                    <div class="text-warning">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="text-muted fst-italic">"Books arrived earlier than expected and were wrapped beautifully. I’m impressed with how smooth everything went. Totally satisfied!"</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#reviewCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#reviewCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer text-light py-4">
+        <div class="container px-4">
+            <div class="row">
+                <div class="col-6 col-lg-4">
+                    <h3 class="pt-3 fw-bold"><b>Ly<i>Books</i></b></h3>
+                    <p>Find and explore the best books from all your favorite writers.</p>
+                </div>
+                <div class="col">
+                    <h4 class="pt-3 fw-bold">Menu</h4>
+                    <ul class="list-unstyled">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#explore">Explore Books</a></li>
+                        <li><a href="#review">Reviews</a></li>
+                    </ul>
+                </div>
+                <div class="col">
+                    <h4 class="pt-3 fw-bold">Company</h4>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Blogs</a></li>
+                        <li><a href="#">Community</a></li>
+                        <li><a href="#">Our team</a></li>
+                        <li><a href="#">Help Center</a></li>
+                    </ul>
+                </div>
+                <div class="col">
+                    <h4 class="pt-3 fw-bold">Contact</h4>
+                    <ul class="list-unstyled">
+                        <li>
+                            <address>
+                            Erica Jovita<br>
+                            45 Diponegoro Street, Central Jakarta, Indonesia<br>
+                            </address>
+                        </li>
+                        <li>
+                            <address>
+                            Ly.Books@email.com<br>
+                            +62 821-2345-6789<br>
+                            </address>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-3 text-lg-end">
+                    <h4 class="pt-3 fw-bold">Social Media</h4>
+                    <div>
+                        <a href="#"><i class="bi bi-facebook fs-2 me-3"></i></a>
+                        <a href="#"><i class="bi bi-twitter fs-2 me-3"></i></a>
+                        <a href="#"><i class="bi bi-instagram fs-2 me-3"></i></a>
+                        <a href="#"><i class="bi bi-linkedin fs-2"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <div class="d-flex justify-content-between">
+                <p class="mb-0">&copy; 2025 LyBooks. All Rights Reserved.</p>
+                <div class="d-flex">
+                    <a href="#" class="text-decoration-none text-light me-4">Terms of use</a>
+                    <a href="#" class="text-decoration-none text-light">Privacy Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.js"></script>
+    <script src="projek2.js"></script>
+</body>
+</html>
